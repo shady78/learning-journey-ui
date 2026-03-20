@@ -1,0 +1,1 @@
+import{Ja as i,S as e,Wb as s}from"./chunk-CQ4GAEJO.js";var f=(()=>{class t{constructor(){this.ts=e(s)}transform(r){return this.ts.t(r)}static{this.\u0275fac=function(n){return new(n||t)}}static{this.\u0275pipe=i({name:"t",type:t,pure:!1})}}return t})();export{f as a};
